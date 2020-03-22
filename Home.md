@@ -5,6 +5,9 @@ You can view the daily reports directly on your Android devices and the results 
 
 This repository also focuses on Android application development techniques aimed to share with the knowledge of how to aggregate, store and display data available on public GitHub projects on modern practices.
 
+## Demo
+![](https://github.com/bluebillxp/android-covid19-reportviewer/raw/master/screenshots/demo.gif)
+
 ## The Global Report
 This view displays information aggregated globally.
 
